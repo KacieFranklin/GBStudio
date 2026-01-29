@@ -1,0 +1,28 @@
+{
+  "_resourceType": "scene",
+  "id": "3bca9d46-be72-4b3a-8d85-0e205a22db16",
+  "_index": 2,
+  "name": "The Speechless Battle",
+  "backgroundId": "6328624b-ff86-4cba-8f5d-3b6ee21a9554",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [],
+  "spritePaletteIds": [
+    null,
+    null,
+    "default-bg-2"
+  ],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_4",
+  "x": 816,
+  "y": 30,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "green",
+  "playerSpriteSheetId": "fc86b00a-b76b-4df8-a528-0dee0b8964e3"
+}

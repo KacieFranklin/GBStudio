@@ -1,0 +1,10 @@
+{
+  "_resourceType": "font",
+  "id": "6f64ae11-178e-4ce8-9051-99abf3bb1bb2",
+  "name": "ascii",
+  "symbol": "font_ascii",
+  "width": 128,
+  "height": 112,
+  "filename": "ascii.png",
+  "mapping": {}
+}

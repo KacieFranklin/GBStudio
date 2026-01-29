@@ -1,0 +1,105 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Brutal Punch",
+      "symbol": "var_brutal_punch"
+    },
+    {
+      "id": "1",
+      "name": "BlindSwing",
+      "symbol": "var_blindswing"
+    },
+    {
+      "id": "2",
+      "name": "Judgement",
+      "symbol": "var_judgement"
+    },
+    {
+      "id": "f7524d14-d222-417d-8726-a86a8527d5c3__L0",
+      "name": "Select",
+      "symbol": "var_select_0"
+    },
+    {
+      "id": "f7524d14-d222-417d-8726-a86a8527d5c3__L1",
+      "name": "EnemyHealth",
+      "symbol": "var_enemyhealth"
+    },
+    {
+      "id": "f7524d14-d222-417d-8726-a86a8527d5c3__L2",
+      "name": "PlayerHealth",
+      "symbol": "var_playerhealth"
+    },
+    {
+      "id": "a47844f7-62d6-4e34-b62c-8ac6a33d9aa4__L1",
+      "name": "EnemyHealth",
+      "symbol": "var_enemyhealth_0"
+    },
+    {
+      "id": "a47844f7-62d6-4e34-b62c-8ac6a33d9aa4__L2",
+      "name": "PlayerHealth",
+      "symbol": "var_playerhealth_0"
+    },
+    {
+      "id": "a47844f7-62d6-4e34-b62c-8ac6a33d9aa4__L3",
+      "name": "Aquaracy",
+      "symbol": "var_aquaracy"
+    },
+    {
+      "id": "a47844f7-62d6-4e34-b62c-8ac6a33d9aa4__L0",
+      "name": "Menu",
+      "symbol": "var_menu_0"
+    },
+    {
+      "id": "a47844f7-62d6-4e34-b62c-8ac6a33d9aa4__L4",
+      "name": "EnemyTurn",
+      "symbol": "var_enemyturn"
+    },
+    {
+      "id": "a47844f7-62d6-4e34-b62c-8ac6a33d9aa4__L5",
+      "name": "Choice",
+      "symbol": "var_choice"
+    },
+    {
+      "id": "96e8dca9-fe60-48f4-bc28-ef785837c372__L5",
+      "name": "Choice",
+      "symbol": "var_choice_0"
+    },
+    {
+      "id": "96e8dca9-fe60-48f4-bc28-ef785837c372__L4",
+      "name": "EnemyTurn",
+      "symbol": "var_enemyturn_0"
+    },
+    {
+      "id": "96e8dca9-fe60-48f4-bc28-ef785837c372__L0",
+      "name": "Menu",
+      "symbol": "var_menu"
+    },
+    {
+      "id": "96e8dca9-fe60-48f4-bc28-ef785837c372__L3",
+      "name": "Aquaracy",
+      "symbol": "var_aquaracy_0"
+    },
+    {
+      "id": "96e8dca9-fe60-48f4-bc28-ef785837c372__L1",
+      "name": "EnemyHealth",
+      "symbol": "var_enemyhealth_1"
+    },
+    {
+      "id": "96e8dca9-fe60-48f4-bc28-ef785837c372__L2",
+      "name": "PlayerHealth",
+      "symbol": "var_playerhealth_1"
+    },
+    {
+      "id": "a863acfe-5fd6-4b13-80af-ac0918523b59__L0",
+      "name": "Class",
+      "symbol": "var_class"
+    },
+    {
+      "id": "d0f3bbc8-bed7-4dc1-8b2b-e0da0ffd6b10__L0",
+      "name": "NextFight",
+      "symbol": "var_nextfight"
+    }
+  ]
+}

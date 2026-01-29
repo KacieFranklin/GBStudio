@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "6328624b-ff86-4cba-8f5d-3b6ee21a9554",
+  "name": "BattleBg",
+  "symbol": "bg_battlebg",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "BattleBg.png",
+  "tileColors": "01168+",
+  "autoColor": true
+}

@@ -1,0 +1,68 @@
+{
+  "_resourceType": "scene",
+  "id": "3300aac7-7b88-45d1-abf9-ee57d7348af6",
+  "_index": 4,
+  "name": "Normal Class",
+  "backgroundId": "6328624b-ff86-4cba-8f5d-3b6ee21a9554",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_6",
+  "x": 248,
+  "y": 40,
+  "script": [
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "You stand before \n  the colosseum.",
+          "It is silent...",
+          " ...You hear \n footsteps draw \n     closer"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 2,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "6c9ae8ea-c8fd-4b94-abb9-84de10f2b446"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "f7524d14-d222-417d-8726-a86a8527d5c3",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "16efb0a7-8b1d-4de0-b2c0-4c82e9776f19"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "playerSpriteSheetId": "fc86b00a-b76b-4df8-a528-0dee0b8964e3"
+}

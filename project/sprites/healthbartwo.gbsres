@@ -1,0 +1,101 @@
+{
+  "_resourceType": "sprite",
+  "id": "aedb6b17-5faa-43d2-9d14-015e87b5601b",
+  "name": "healthBarTwo",
+  "symbol": "sprite_healthbartwo",
+  "numFrames": 6.125,
+  "filename": "healthBarTwo.png",
+  "checksum": "1a76109312413cd01835e0eb7724c08d0ca44592",
+  "width": 98,
+  "height": 6,
+  "states": [
+    {
+      "id": "6eed94b4-8d60-41e2-9724-84ab8a5ee250",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ab4b5a01-2060-4013-81ce-d3891f64c96a",
+          "frames": [
+            {
+              "id": "52fef48d-f4ea-4962-9dd0-7c7446051ec3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27fcfa63-224e-45fb-8a96-88e158fbf227",
+          "frames": [
+            {
+              "id": "0d17b3c3-1926-45b0-a558-762be51a889f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "268adda9-2374-4a75-85ee-90d801ac93f2",
+          "frames": [
+            {
+              "id": "25b74558-6dd1-4474-bd06-7bc861c77383",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2a6598ca-a5a7-4449-9335-849426a18629",
+          "frames": [
+            {
+              "id": "f75fe35b-48af-4c39-a9a1-3e4fcf398e03",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1bb37a53-b745-4b1e-ab9e-ede60888a77f",
+          "frames": [
+            {
+              "id": "f01bdf7b-7585-4545-8945-16cff688541e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce3809a6-85c3-4eae-bfd5-4a492e4490f1",
+          "frames": [
+            {
+              "id": "049e01be-d8f5-4c72-ba78-b78def55f6f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b721c665-53f5-4659-94e2-ee7fa898e4f3",
+          "frames": [
+            {
+              "id": "5ad7af91-6184-4d0c-a76e-53c9fadfe40c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "732fb8df-77ba-4736-bf9a-e8086abcf8b3",
+          "frames": [
+            {
+              "id": "15d4e052-331e-494a-b763-2c07ba056825",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15
+}

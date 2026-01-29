@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "41fd6a1e-39c5-41ba-ab2a-1dd83e748b8b",
+  "_index": 5,
+  "name": "The Soundless Battle",
+  "backgroundId": "6328624b-ff86-4cba-8f5d-3b6ee21a9554",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_0",
+  "x": 816,
+  "y": 256,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "labelColor": "green"
+}

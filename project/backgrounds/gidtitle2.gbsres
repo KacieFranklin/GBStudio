@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "d24fe3af-75ba-4b35-8f0f-0b0a8c6afd3f",
+  "name": "GIDTitle2",
+  "symbol": "bg_gidtitle2",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "GIDTitle2.png",
+  "tileColors": "",
+  "autoColor": false
+}

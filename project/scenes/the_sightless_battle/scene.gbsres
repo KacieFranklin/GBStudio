@@ -1,0 +1,32 @@
+{
+  "_resourceType": "scene",
+  "id": "f7524d14-d222-417d-8726-a86a8527d5c3",
+  "_index": 0,
+  "type": "TOPDOWN",
+  "name": "The Sightless Battle",
+  "symbol": "scene_1",
+  "x": 440,
+  "y": 128,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "6328624b-ff86-4cba-8f5d-3b6ee21a9554",
+  "tilesetId": "",
+  "paletteIds": [
+    "",
+    "default-bg-2",
+    "",
+    "",
+    ""
+  ],
+  "spritePaletteIds": [
+    "default-bg-2"
+  ],
+  "autoFadeSpeed": 1,
+  "playerSpriteSheetId": "11b5452b-187c-43a3-afb1-a1f4f74ffda2",
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "",
+  "labelColor": "green"
+}
